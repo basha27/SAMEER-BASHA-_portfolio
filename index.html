@@ -105,7 +105,7 @@
                         <span class="w-2 h-2 rounded-full bg-gold-600"></span>
                         Featured Project
                     </a>
-                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">All Projects (11)</a>
+                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">All Projects (12)</a>
                     <a href="#credentials" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Experience &amp; Credentials</a>
                     <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Contact</a>
                 </nav>
@@ -135,7 +135,7 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
             <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">About</a>
             <a href="#featured" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-gold-600 bg-gold-50/60">Featured: Project SAHAJ</a>
-            <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">All Projects (11)</a>
+            <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">All Projects (12)</a>
             <a href="#credentials" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Experience &amp; Credentials</a>
             <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Contact</a>
             <div class="pt-2 border-t border-slate-100 flex items-center gap-3 px-3">
@@ -229,7 +229,7 @@
 
                         <div class="bg-navy-800/80 backdrop-blur-sm border border-slate-700/80 p-5 rounded-2xl">
                             <div class="text-blue-400 text-xs font-bold uppercase tracking-wider mb-1">Project Portfolio</div>
-                            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">11 Systems</div>
+                            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">12 Systems</div>
                             <div class="text-slate-300 text-xs sm:text-sm mt-1">AI, Telemetry, Full-Stack &amp; Hardware</div>
                         </div>
 
@@ -345,13 +345,13 @@
         </div>
     </section>
 
-    <!-- All 11 Projects Section with Interactive Category Filters -->
+    <!-- All 12 Projects Section with Interactive Category Filters -->
     <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div class="space-y-2">
                 <span class="text-xs font-bold uppercase tracking-widest text-cobalt-600">Complete Engineering &amp; Business Portfolio</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
-                    All 11 Ranked Projects
+                    All 12 Ranked Projects
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base max-w-2xl">
                     Ordered by executive and technical impact—spanning national award-winning hardware telemetry, open-source developer platforms, AI outreach automation, real-time data pipelines, and enterprise systems.
@@ -361,7 +361,7 @@
             <!-- Interactive Filter Tabs -->
             <div id="filter-bar" class="flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm">
                 <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-all">
-                    All Projects (11)
+                    All Projects (12)
                 </button>
                 <button data-filter="business" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-navy-900 hover:bg-slate-100 transition-all">
                     Featured &amp; Business
@@ -689,7 +689,7 @@
 
     <!-- Application Data & Interactive Logic -->
     <script>
-        // Master Repository of All 11 Ranked Projects
+        // Master Repository of All 12 Ranked Projects
         const projectsData = [
             {
                 id: 1,
@@ -752,11 +752,30 @@ rank: "#3",
                 ],
                 tech: ["Python", "Streamlit", "Pandas", "NumPy", "Tailwind CSS", "JavaScript", "SHA-256", "Netlify"]
             },
+            {
+                id: 12,
+                rank: "#4",
+                title: "SAHAJ OS v2.0 — Real-Time AI Operating System & Hardware Digital Twin",
+                subtitle: "Gemini 2.5 Flash Formulation Engine & 4-Stage Automated Natural Dyeing Digital Twin",
+                categories: ["business", "data", "fullstack"],
+                badge: "Live AI Digital Twin • Buildathon",
+                isFeatured: true,
+                liveUrl: "https://basha27.github.io/sahaj-os-v2/",
+                repoUrl: "https://github.com/basha27/sahaj-os-v2",
+                summary: "Production-grade edge AI operating system and hardware digital twin for the SAHAJ Automated Natural Textile Dyeing Machine—combining Google Gemini 2.5 Flash Color-to-Chemistry formulation, 1.6x–1.8x evaporation water-compensation physics, 4 automated hardware stages with 800 RPM spin-dry, English Web Speech voice narration, and OECD 301B Zero-Toxic Sustainability Certificates.",
+                problem: "Artisanal natural textile dyeing suffers from unpredictable evaporation water losses, inconsistent botanical dosing, toxic synthetic azo runoff in industrial alternatives, and lack of real-time batch auditability.",
+                architecture: "Engineered a modular Python Flask + Pydantic backend (Cloud Run Dockerfile) powered by the official google-genai SDK (gemini-2.5-flash) with strict structured JSON schemas, deterministic botanical fallback, and REST endpoints (/api/formulate, /api/chat, /api/telemetry, /api/certificate). Paired with a 1024x600 Raspberry Pi touchscreen dashboard (Tailwind CSS, Chart.js live PID thermal curves, Web Speech API narrator) and 15/15 automated tests.",
+                impact: [
+                    "Live interactive digital twin deployed at https://basha27.github.io/sahaj-os-v2/ with 1x Real-Time and 10x Stage Demo execution modes.",
+                    "Quantifies industrial unit economics at ₹7.65/L while saving 85–92% water vs. traditional open-pan artisanal dyeing with zero toxic runoff.",
+                    "Includes embedded 'Ask SAHAJ AI' co-pilot, live telemetry ledger, and 1-click SHA-256 verified Sustainability Batch Certificate downloads."
+                ],
+                tech: ["Python", "Flask", "Gemini 2.5 Flash", "Pydantic", "Chart.js", "Tailwind CSS", "Web Speech API", "Docker"]
+            },
 
             {
                 id: 2,
-                
-rank: "#4",
+                rank: "#5",
                 title: "AI Email Automation & Excel Lead Tracking System",
                 subtitle: "Automated Outreach & CRM Workflow",
                 categories: ["business", "data"],
@@ -774,7 +793,7 @@ rank: "#4",
             },
             {
                 id: 3,
-                rank: "#5",
+                rank: "#6",
                 title: "Real-Time Stock Market Data Pipeline",
                 subtitle: "High-Frequency Streaming & Time-Series Analytics",
                 categories: ["data"],
@@ -792,7 +811,7 @@ rank: "#4",
             },
             {
                 id: 4,
-                rank: "#6",
+                rank: "#7",
                 title: "Smart Campus Predictive Analytics & KPI Dashboard",
                 subtitle: "Student Performance & Early-Risk Modeling",
                 categories: ["business", "data"],
@@ -810,7 +829,7 @@ rank: "#4",
             },
             {
                 id: 5,
-                rank: "#7",
+                rank: "#8",
                 title: "FoodLink — Food Redistribution Platform",
                 subtitle: "Multi-Stakeholder Social Impact Web Platform",
                 categories: ["business", "fullstack"],
@@ -828,7 +847,7 @@ rank: "#4",
             },
             {
                 id: 6,
-                rank: "#8",
+                rank: "#9",
                 title: "SmartSpend — Personal Expense Data Pipeline",
                 subtitle: "Automated Financial ETL & Trend Analytics",
                 categories: ["data"],
@@ -846,7 +865,7 @@ rank: "#4",
             },
             {
                 id: 7,
-                rank: "#9",
+                rank: "#10",
                 title: "Student Expense Analysis Database",
                 subtitle: "Relational Schema & Analytical SQL Reporting",
                 categories: ["data"],
@@ -864,7 +883,7 @@ rank: "#4",
             },
             {
                 id: 8,
-                rank: "#10",
+                rank: "#11",
                 title: "Smart Parking Management System",
                 subtitle: "Enterprise Microservices & Automated Billing",
                 categories: ["fullstack"],
@@ -882,7 +901,7 @@ rank: "#4",
             },
             {
                 id: 9,
-                rank: "#11",
+                rank: "#12",
                 title: "Wireless EV Vehicle Charger",
                 subtitle: "Resonant Inductive Power Transfer Prototype",
                 categories: ["fullstack"],
