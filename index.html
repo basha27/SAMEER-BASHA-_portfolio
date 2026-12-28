@@ -730,8 +730,33 @@
                 tech: ["FastAPI", "Python", "React", "TypeScript", "Tailwind CSS", "Netlify Functions", "GitHub API", "CLI"]
             },
             {
+
+                id: 11,
+                
+rank: "#3",
+
+                title: "VyaparSutra (व्यापारसूत्र)",
+                subtitle: "AI-Driven Personalized Promotion & Inventory Alignment Planner for Indian Retail",
+                categories: ["business", "data", "fullstack"],
+                badge: "AI + Deterministic Guardrails",
+                isFeatured: true,
+                liveUrl: "https://vyaparsutra.netlify.app",
+                repoUrl: "https://github.com/basha27/Vyapara-Sutra",
+                summary: "Indian retail promotion and inventory alignment planner in ₹ INR combining 6-tier price elasticity, market-basket affinity (Support, Confidence, Lift), SHA-256 shopper masking, and deterministic margin/safety-stock guardrails with a live Custom Warehouse SKU Simulator.",
+                problem: "Retailers often run disconnected promotions that discount thin-margin staples below cost or trigger festival stockouts while overstocked slow-movers tie up working capital.",
+                architecture: "Modular Python + Streamlit architecture (data_loader.py, ai_scoring.py, guardrails.py, app.py) paired with a live interactive Netlify web showroom featuring 4s-timeout CSV ingestion with fail-safe fallback, SHA-256 PII masking, 6-tier elasticity math, and 6 runtime guardrail invariants.",
+                impact: [
+                    "Enforces 6/6 hard business invariants (Cost Floor, Min Margin %, Pre/Post-Promo Safety Stock) so zero APPROVED deals lose money or stock out",
+                    "Evaluates 19 Indian retail SKUs & 320 baskets across 4 regions with live Approve/Hold/Reject workflow and CSV campaign export",
+                    "Includes a live Custom Warehouse SKU Simulator and one-way SHA-256 masking across 100 shoppers with zero raw PII"
+                ],
+                tech: ["Python", "Streamlit", "Pandas", "NumPy", "Tailwind CSS", "JavaScript", "SHA-256", "Netlify"]
+            },
+
+            {
                 id: 2,
-                rank: "#3",
+                
+rank: "#4",
                 title: "AI Email Automation & Excel Lead Tracking System",
                 subtitle: "Automated Outreach & CRM Workflow",
                 categories: ["business", "data"],
@@ -749,7 +774,7 @@
             },
             {
                 id: 3,
-                rank: "#4",
+                rank: "#5",
                 title: "Real-Time Stock Market Data Pipeline",
                 subtitle: "High-Frequency Streaming & Time-Series Analytics",
                 categories: ["data"],
@@ -767,7 +792,7 @@
             },
             {
                 id: 4,
-                rank: "#5",
+                rank: "#6",
                 title: "Smart Campus Predictive Analytics & KPI Dashboard",
                 subtitle: "Student Performance & Early-Risk Modeling",
                 categories: ["business", "data"],
@@ -785,7 +810,7 @@
             },
             {
                 id: 5,
-                rank: "#6",
+                rank: "#7",
                 title: "FoodLink — Food Redistribution Platform",
                 subtitle: "Multi-Stakeholder Social Impact Web Platform",
                 categories: ["business", "fullstack"],
@@ -803,7 +828,7 @@
             },
             {
                 id: 6,
-                rank: "#7",
+                rank: "#8",
                 title: "SmartSpend — Personal Expense Data Pipeline",
                 subtitle: "Automated Financial ETL & Trend Analytics",
                 categories: ["data"],
@@ -821,7 +846,7 @@
             },
             {
                 id: 7,
-                rank: "#8",
+                rank: "#9",
                 title: "Student Expense Analysis Database",
                 subtitle: "Relational Schema & Analytical SQL Reporting",
                 categories: ["data"],
@@ -839,7 +864,7 @@
             },
             {
                 id: 8,
-                rank: "#9",
+                rank: "#10",
                 title: "Smart Parking Management System",
                 subtitle: "Enterprise Microservices & Automated Billing",
                 categories: ["fullstack"],
@@ -857,7 +882,7 @@
             },
             {
                 id: 9,
-                rank: "#10",
+                rank: "#11",
                 title: "Wireless EV Vehicle Charger",
                 subtitle: "Resonant Inductive Power Transfer Prototype",
                 categories: ["fullstack"],
@@ -872,26 +897,6 @@
                     "Strengthened hands-on hardware prototyping and cross-disciplinary engineering skills."
                 ],
                 tech: ["Hardware Prototyping", "Electrical Engineering", "Wireless Power Transfer", "Circuit Design"]
-            },
-            {
-                id: 11,
-                rank: "#11",
-                title: "VyaparSutra (व्यापारसूत्र)",
-                subtitle: "AI-Driven Personalized Promotion & Inventory Alignment Planner for Indian Retail",
-                categories: ["business", "data", "fullstack"],
-                badge: "AI + Deterministic Guardrails",
-                isFeatured: false,
-                liveUrl: "https://vyaparsutra.netlify.app",
-                repoUrl: "https://github.com/basha27/Vyapara-Sutra",
-                summary: "Indian retail promotion and inventory alignment planner in ₹ INR combining 6-tier price elasticity, market-basket affinity (Support, Confidence, Lift), SHA-256 shopper masking, and deterministic margin/safety-stock guardrails with a live Custom Warehouse SKU Simulator.",
-                problem: "Retailers often run disconnected promotions that discount thin-margin staples below cost or trigger festival stockouts while overstocked slow-movers tie up working capital.",
-                architecture: "Modular Python + Streamlit architecture (data_loader.py, ai_scoring.py, guardrails.py, app.py) paired with a live interactive Netlify web showroom featuring 4s-timeout CSV ingestion with fail-safe fallback, SHA-256 PII masking, 6-tier elasticity math, and 6 runtime guardrail invariants.",
-                impact: [
-                    "Enforces 6/6 hard business invariants (Cost Floor, Min Margin %, Pre/Post-Promo Safety Stock) so zero APPROVED deals lose money or stock out",
-                    "Evaluates 19 Indian retail SKUs & 320 baskets across 4 regions with live Approve/Hold/Reject workflow and CSV campaign export",
-                    "Includes a live Custom Warehouse SKU Simulator and one-way SHA-256 masking across 100 shoppers with zero raw PII"
-                ],
-                tech: ["Python", "Streamlit", "Pandas", "NumPy", "Tailwind CSS", "JavaScript", "SHA-256", "Netlify"]
             }
         ];
 
