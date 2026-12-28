@@ -105,7 +105,7 @@
                         <span class="w-2 h-2 rounded-full bg-gold-600"></span>
                         Featured Project
                     </a>
-                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">All Projects (9)</a>
+                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">All Projects (10)</a>
                     <a href="#credentials" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Experience &amp; Credentials</a>
                     <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-navy-900 transition-colors">Contact</a>
                 </nav>
@@ -135,7 +135,7 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
             <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">About</a>
             <a href="#featured" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-gold-600 bg-gold-50/60">Featured: Project SAHAJ</a>
-            <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">All Projects (9)</a>
+            <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">All Projects (10)</a>
             <a href="#credentials" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Experience &amp; Credentials</a>
             <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900">Contact</a>
             <div class="pt-2 border-t border-slate-100 flex items-center gap-3 px-3">
@@ -229,7 +229,7 @@
 
                         <div class="bg-navy-800/80 backdrop-blur-sm border border-slate-700/80 p-5 rounded-2xl">
                             <div class="text-blue-400 text-xs font-bold uppercase tracking-wider mb-1">Project Portfolio</div>
-                            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">9 Systems</div>
+                            <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">10 Systems</div>
                             <div class="text-slate-300 text-xs sm:text-sm mt-1">AI, Telemetry, Full-Stack &amp; Hardware</div>
                         </div>
 
@@ -345,23 +345,23 @@
         </div>
     </section>
 
-    <!-- All 9 Projects Section with Interactive Category Filters -->
+    <!-- All 10 Projects Section with Interactive Category Filters -->
     <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div class="space-y-2">
                 <span class="text-xs font-bold uppercase tracking-widest text-cobalt-600">Complete Engineering &amp; Business Portfolio</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
-                    All 9 Ranked Projects
+                    All 10 Ranked Projects
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base max-w-2xl">
-                    Ordered by executive and technical impact—spanning national award-winning hardware telemetry, AI outreach automation, real-time data pipelines, and enterprise platforms.
+                    Ordered by executive and technical impact—spanning national award-winning hardware telemetry, open-source developer platforms, AI outreach automation, real-time data pipelines, and enterprise systems.
                 </p>
             </div>
 
             <!-- Interactive Filter Tabs -->
             <div id="filter-bar" class="flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm">
                 <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-all">
-                    All Projects (9)
+                    All Projects (10)
                 </button>
                 <button data-filter="business" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-navy-900 hover:bg-slate-100 transition-all">
                     Featured &amp; Business
@@ -674,9 +674,13 @@
                     <button onclick="closeProjectModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors">
                         Close
                     </button>
-                    <a href="https://github.com/basha27" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-navy-900 hover:bg-cobalt-600 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                    <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden w-full sm:w-auto px-6 py-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white font-semibold text-sm transition-colors items-center justify-center gap-2">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Launch Live App</span>
+                    </a>
+                    <a id="modal-repo-link" href="https://github.com/basha27" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-navy-900 hover:bg-cobalt-600 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
                         <i class="fa-brands fa-github"></i>
-                        <span>View on GitHub (basha27)</span>
+                        <span id="modal-repo-label">View on GitHub (basha27)</span>
                     </a>
                 </div>
             </div>
@@ -685,7 +689,7 @@
 
     <!-- Application Data & Interactive Logic -->
     <script>
-        // Master Repository of All 9 Ranked Projects
+        // Master Repository of All 10 Ranked Projects
         const projectsData = [
             {
                 id: 1,
@@ -706,8 +710,28 @@
                 tech: ["Raspberry Pi 4B", "Python", "IoT Sensors", "Signal Filtering", "Solid-State Relays", "Product Pitching"]
             },
             {
-                id: 2,
+                id: 10,
                 rank: "#2",
+                title: "RepoLens — Open-Source Repository Intelligence & Quality Platform",
+                subtitle: "Live Full-Stack GitHub Repository Health Analyzer & CLI",
+                categories: ["business", "data", "fullstack"],
+                badge: "Live Production SaaS • Open Source",
+                isFeatured: true,
+                liveUrl: "https://repolens-app.netlify.app/",
+                repoUrl: "https://github.com/basha27/repolens",
+                summary: "Production full-stack developer platform that analyzes public GitHub repositories across 26 language-aware rules covering documentation, testing, CI, structure, collaboration readiness, and dependency hygiene.",
+                problem: "Many GitHub repositories contain strong code but miss essential engineering practices—such as clear setup docs, automated tests, CI workflows, licenses, and contributor templates—making onboarding and evaluation difficult.",
+                architecture: "Architected a modular FastAPI + SQLAlchemy/Alembic backend and CLI alongside a React 19 + TypeScript + Tailwind CSS dashboard deployed live on Netlify with serverless Functions and Blobs persistence. Enforces strict HTTPS GitHub URL validation, SSRF allowlisting (api.github.com), deterministic weighted scoring, JSON/HTML exports, and scan-over-scan comparisons.",
+                impact: [
+                    "Deployed live at https://repolens-app.netlify.app/ with real-time public GitHub API analysis, interactive chronometer health reports, and downloadable JSON/HTML exports.",
+                    "Published open-source v1.0.0 release on GitHub (basha27/repolens) with 51 backend Pytest tests, frontend Vitest tests, and automated GitHub Actions CI.",
+                    "Achieved a 100/100 Grade A self-scan across all 26 language-aware quality rules with transparent scoring normalization and zero code execution."
+                ],
+                tech: ["FastAPI", "Python", "React", "TypeScript", "Tailwind CSS", "Netlify Functions", "GitHub API", "CLI"]
+            },
+            {
+                id: 2,
+                rank: "#3",
                 title: "AI Email Automation & Excel Lead Tracking System",
                 subtitle: "Automated Outreach & CRM Workflow",
                 categories: ["business", "data"],
@@ -725,7 +749,7 @@
             },
             {
                 id: 3,
-                rank: "#3",
+                rank: "#4",
                 title: "Real-Time Stock Market Data Pipeline",
                 subtitle: "High-Frequency Streaming & Time-Series Analytics",
                 categories: ["data"],
@@ -743,7 +767,7 @@
             },
             {
                 id: 4,
-                rank: "#4",
+                rank: "#5",
                 title: "Smart Campus Predictive Analytics & KPI Dashboard",
                 subtitle: "Student Performance & Early-Risk Modeling",
                 categories: ["business", "data"],
@@ -761,7 +785,7 @@
             },
             {
                 id: 5,
-                rank: "#5",
+                rank: "#6",
                 title: "FoodLink — Food Redistribution Platform",
                 subtitle: "Multi-Stakeholder Social Impact Web Platform",
                 categories: ["business", "fullstack"],
@@ -779,7 +803,7 @@
             },
             {
                 id: 6,
-                rank: "#6",
+                rank: "#7",
                 title: "SmartSpend — Personal Expense Data Pipeline",
                 subtitle: "Automated Financial ETL & Trend Analytics",
                 categories: ["data"],
@@ -797,7 +821,7 @@
             },
             {
                 id: 7,
-                rank: "#7",
+                rank: "#8",
                 title: "Student Expense Analysis Database",
                 subtitle: "Relational Schema & Analytical SQL Reporting",
                 categories: ["data"],
@@ -815,7 +839,7 @@
             },
             {
                 id: 8,
-                rank: "#8",
+                rank: "#9",
                 title: "Smart Parking Management System",
                 subtitle: "Enterprise Microservices & Automated Billing",
                 categories: ["fullstack"],
@@ -833,7 +857,7 @@
             },
             {
                 id: 9,
-                rank: "#9",
+                rank: "#10",
                 title: "Wireless EV Vehicle Charger",
                 subtitle: "Resonant Inductive Power Transfer Prototype",
                 categories: ["fullstack"],
@@ -909,12 +933,17 @@
                             </div>
 
                             <!-- Card Buttons -->
-                            <div class="flex items-center gap-2.5">
-                                <button onclick="openProjectModal(${project.id})" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-cobalt-600 text-white text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-2">
-                                    <span>View Case Study</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="openProjectModal(${project.id})" class="flex-1 py-2.5 px-3.5 rounded-xl bg-navy-900 hover:bg-cobalt-600 text-white text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-1.5">
+                                    <span>Case Study</span>
                                     <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
                                 </button>
-                                <a href="https://github.com/basha27" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 transition-colors" title="View on GitHub">
+                                ${project.liveUrl ? `
+                                <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-1.5" title="Open Live App">
+                                    <i class="fa-solid fa-globe text-xs"></i>
+                                    <span>Live</span>
+                                </a>` : ''}
+                                <a href="${project.repoUrl || 'https://github.com/basha27'}" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 transition-colors" title="${project.repoUrl ? 'View Repository on GitHub' : 'View on GitHub'}">
                                     <i class="fa-brands fa-github text-base"></i>
                                 </a>
                             </div>
@@ -959,6 +988,22 @@
             document.getElementById('modal-tech').innerHTML = project.tech
                 .map(t => `<span class="px-3 py-1 rounded-lg bg-navy-900 text-white text-xs font-medium">${t}</span>`)
                 .join('');
+
+            const liveLinkEl = document.getElementById('modal-live-link');
+            if (project.liveUrl) {
+                liveLinkEl.href = project.liveUrl;
+                liveLinkEl.classList.remove('hidden');
+                liveLinkEl.classList.add('flex');
+            } else {
+                liveLinkEl.href = '#';
+                liveLinkEl.classList.add('hidden');
+                liveLinkEl.classList.remove('flex');
+            }
+
+            const repoLinkEl = document.getElementById('modal-repo-link');
+            const repoLabelEl = document.getElementById('modal-repo-label');
+            repoLinkEl.href = project.repoUrl || 'https://github.com/basha27';
+            repoLabelEl.textContent = project.repoUrl ? 'View Repository on GitHub' : 'View on GitHub (basha27)';
 
             modal.classList.remove('hidden');
             modal.classList.add('flex');
